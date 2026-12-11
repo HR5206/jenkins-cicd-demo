@@ -4,7 +4,7 @@ pipeline {
     options {
         skipDefaultCheckout(true)
         disableConcurrentBuilds()
-        timeou(time: 20, unit: 'MINUTES')
+        timeout(time: 20, unit: 'MINUTES')
     }
 
     environment {
