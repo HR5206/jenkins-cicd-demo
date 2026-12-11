@@ -12,6 +12,10 @@ pipeline {
         CONTAINER_NAME = 'jenkins-cicd-demo'
     }
 
+    triggers {
+        pollSCM('H/5 * * * *')
+    }
+
     stages {
         stage('Checkout') {
             steps {
