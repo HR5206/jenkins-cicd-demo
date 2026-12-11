@@ -4,7 +4,7 @@ const PORT = process.env.PORT || 3000;
 
 
 app.get('/', (req, res) => {
-    res.send("Hello from Jenkins CI/CD Pipeline!");
+    res.send('Hello from Jenkins! Automatic deployment check: version 2.');
 });
 
 app.get('/health', (req, res) => {
