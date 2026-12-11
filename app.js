@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/health', (req, res) => {
-    res.status(200).json({ status: 'BROKEN'});
+    res.status(200).json({ status: 'OK'});
 });
 
 if (require.main === module) {
